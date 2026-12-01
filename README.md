@@ -32,11 +32,3 @@ python main.py \
   --output_dir outputs/resnet50
 ```
 Optional: add `--cross_model_name` to evaluate transfer.
-
-## Visual Demos
-
-![safe_mode](docs/safe_mode.png)
-Illustrative visualization of effective on data authorization on MLLM. NTEs are usable only by the authorized model.
-
-![standard_mode](docs/standard_mode.png)
-Clean inputs remain interpretable by arbitrary downstream (unauthorized) models.
